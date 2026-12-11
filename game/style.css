@@ -1,0 +1,65 @@
+/* style.css — layout and colour. The map is coloured ASCII text, nothing else:
+   no images, no fonts to load, so the game opens offline exactly as shipped. */
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: #0b1020; color: #e8e4d8;
+  font-family: ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, monospace;
+}
+#app { max-width: 1280px; margin: 0 auto; padding: 10px 14px 6px; }
+header { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+h1 { font-size: 22px; margin: 2px 0 6px; letter-spacing: 1px; color: #ffd98a; }
+h1 .sub { color: #9fd8c9; font-size: 16px; }
+.seedline { font-size: 15px; color: #b8c4e0; white-space: nowrap; }
+.seedline b { color: #ffd98a; }
+.pass-strip { display: flex; gap: 5px; margin: 2px 0 8px; }
+.pass-strip span {
+  flex: 1; text-align: center; font-size: 13.5px; padding: 3px 2px;
+  border: 1px solid #33406b; border-radius: 5px; color: #8fa0c8; background: #111830;
+}
+.pass-strip span.here { color: #0b1020; background: #ffd98a; border-color: #ffd98a; font-weight: 700; }
+.pass-strip span.seen { color: #d8e2f8; border-color: #5a6ea8; }
+.pass-strip span.quest { box-shadow: inset 0 0 0 2px #ff9d5c; }
+.layout { display: flex; gap: 14px; align-items: flex-start; }
+.map-wrap { position: relative; }
+pre.map {
+  margin: 0; font-size: 19px; line-height: 1.08; letter-spacing: 1.5px;
+  background: #0e1730; border: 2px solid #33406b; border-radius: 8px; padding: 8px 10px;
+}
+pre.map.changed { background: #1c1226; border-color: #8a4a6b; }
+.map .wall { color: #5a6ea8; } .map .floor { color: #46557f; }
+.map .scree { color: #c9b18a; } .map .pine { color: #3fae6a; }
+.map .ice { color: #8fe3ff; } .map .snow { color: #dfe8ff; }
+.map .gate { color: #ffd98a; font-weight: 700; } .map .exit { color: #7dffb0; font-weight: 700; }
+.map .shrine { color: #ffe97a; font-weight: 700; } .map .quest { color: #ff9d5c; font-weight: 700; }
+.map .cache { color: #ffe97a; } .map .avalanche { color: #e8e4d8; font-weight: 700; }
+.map .water { color: #4aa8ff; } .map .fallen { color: #8a6a4a; }
+.map .player { color: #ffffff; background: #b3541e; font-weight: 700; border-radius: 3px; }
+.map .beast { color: #ff6b6b; font-weight: 700; } .map .spirit { color: #c99aff; font-weight: 700; }
+.map .boss { color: #ff3b3b; background: #3d0d0d; font-weight: 700; }
+.map .gear { color: #7dffb0; font-weight: 700; } .map .dark { color: #1a2242; }
+.panel { flex: 1; min-width: 340px; font-size: 14px; line-height: 1.3; }
+.card { background: #111830; border: 1px solid #33406b; border-radius: 8px; padding: 6px 11px; margin-bottom: 7px; }
+.card h2 { font-size: 15px; margin: 0 0 4px; color: #9fd8c9; letter-spacing: 1.5px; }
+.quest-title { font-size: 17px; color: #ffb37a; font-weight: 700; }
+.clue { color: #ffe97a; }
+.hpbar { color: #ff6b6b; letter-spacing: 2px; }
+.gear-list { margin: 2px 0; padding-left: 18px; }
+.gear-list .have { color: #7dffb0; } .gear-list .lack { color: #7787ad; }
+.encounter { border-color: #b3541e; background: #241428; }
+.encounter .intent { color: #ff9d5c; font-weight: 700; font-size: 17px; }
+.encounter ol { margin: 4px 0 2px; padding-left: 22px; }
+.encounter li b { color: #ffd98a; }
+.changed-banner { color: #ff9dd2; font-weight: 700; }
+.log { font-size: 13.5px; color: #c4cee8; }
+.log div:first-child { color: #ffffff; }
+footer { display: flex; justify-content: space-between; gap: 18px; font-size: 13.5px; color: #8fa0c8; padding-top: 4px; }
+footer .keys b { color: #d8e2f8; }
+.overlay {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  background: rgba(5, 8, 18, 0.78); border-radius: 8px; text-align: center;
+}
+.overlay .box { background: #141d3d; border: 2px solid #ffd98a; border-radius: 10px; padding: 20px 30px; max-width: 520px; }
+.overlay h2 { margin: 0 0 8px; font-size: 27px; color: #ffd98a; }
+.overlay p { font-size: 16.5px; line-height: 1.45; margin: 5px 0; }
+.overlay .stats { color: #9fd8c9; }
+</style>
